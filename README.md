@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:047857,50:10b981,100:a3e635&text=Nicol%C3%A1s%20Ojeda%20Correa&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Dise%C3%B1ador%20de%20Producto%20Digital%20%C2%B7%20Desarrollador%20Full%20Stack%20%C2%B7%20Enfoque%20en%20IA&descSize=17&descAlignY=78&section=header" alt="Banner de Nicolás Ojeda Correa" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:047857,50:10b981,100:a3e635&text=Nicol%C3%A1s%20Ojeda%20Correa&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Product%20Engineer%20%C2%B7%20Full%20Stack%20%2B%20IA%20%C2%B7%20Ecosistema%20Digital%20de%20la%20C%C3%A1mara&descSize=17&descAlignY=78&section=header" alt="Banner de Nicolás Ojeda Correa" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=760&height=60&lines=Dise%C3%B1ador+de+Producto+y+Full+Stack;Plataformas+institucionales+en+producci%C3%B3n;Construyo+la+capa+de+IA+dentro+del+producto;Django+%7C+React+%7C+PostgreSQL+%7C+Claude+%7C+MCP" alt="Títulos en evolución" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=760&height=60&lines=Product+Engineer+%C2%B7+Full+Stack+%2B+IA;643+cuentas+y+81.964+empresas+en+producci%C3%B3n;Construyo+la+capa+de+IA+dentro+del+producto;Django+%7C+React+%7C+PostgreSQL+%7C+Claude+%7C+MCP" alt="Títulos en evolución" />
 </div>
 
 ###
@@ -11,6 +11,9 @@
 <div align="center">
   <a href="https://cv-web-ten-red.vercel.app/">
     <img src="https://img.shields.io/static/v1?message=Portafolio%20Web&logo=googlechrome&label=&color=059669&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="portafolio web" />
+  </a>
+  <a href="https://hub.camarabaq.org.co">
+    <img src="https://img.shields.io/static/v1?message=Ecosistema%20Digital%20CCB%20en%20vivo&logo=rocket&label=&color=1e3a8a&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="ecosistema digital ccb en producción" />
   </a>
   <a href="mailto:ojedacorreanicolas@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=16a34a&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="gmail" />
@@ -34,7 +37,7 @@
     <td width="190"><b>🏛️ Cámara de Comercio<br/>de Barranquilla</b><br/><sub>Mayo 2026 — Actualidad</sub></td>
     <td>
       <b>Diseñador de Producto Digital y Desarrollador Full Stack</b> · Área de Desarrollo y Prospectiva<br/><br/>
-      Llevo productos digitales de la idea al prototipo listo para producción: discovery, digitalización del proceso, integración de IA y construcción del MVP. La pieza central es el <b>punto de integración</b>: una plataforma donde cada producto del área vive como una aplicación más sobre <b>un despliegue, un login y una base de datos</b>, en vez de levantar infraestructura por proyecto.
+      Llevo los productos digitales de la Cámara de la idea al MVP en producción: discovery, arquitectura, integración de IA y entrega. Diseñé y lidero el <b><a href="https://hub.camarabaq.org.co">Ecosistema Digital de la Cámara de Comercio</a></b>: cada producto vive como una aplicación más sobre <b>un despliegue, un login y una base de datos</b>, en vez de levantar infraestructura por proyecto. Encima corren Tu Mejor Proveedor, Compliance CCB, InfoRUP, Monitor CCB, la Rueda de negocios y un panel de administración que mide el producto con analítica propia, KPIs y embudos.
     </td>
   </tr>
 </table>
@@ -43,9 +46,12 @@
 
 | | |
 |---|---|
-| 🚀 **En producción** desde julio de 2026 | 🗄️ **24 modelos** · 67 migraciones versionadas |
-| 🔌 **83 operaciones** de API sobre 74 rutas | 🏢 **~67.500 empresas** en el directorio |
-| ✅ **664 pruebas** de backend · 342 de frontend | 🤖 **14 herramientas MCP** con costo por llamada |
+| 🚀 **v1.12** en producción desde julio de 2026 | 🏢 **81.964 empresas** en el directorio, sincronizadas a diario |
+| 👥 **643 cuentas** · 98 % con SSO de la Cámara | 📈 **11.473 acciones** y 26.434 páginas vistas |
+| 🤝 **966 matches** en la primera rueda de negocios | 🤖 **616 llamadas a Claude** · US$ 11,77 medidos |
+| 🔌 **93 operaciones** de API sobre 82 rutas | ✅ **+1.000 pruebas** en el gate de CI · 14 herramientas MCP |
+
+<sub>Cifras de uso del panel de administración en producción al 14 de diciembre de 2026; cifras de código, del repositorio.</sub>
 
 </div>
 
@@ -65,7 +71,7 @@
 
 ```mermaid
 timeline
-    title De Junior a Producto + Full Stack con enfoque en IA
+    title De Junior a Product Engineer con enfoque en IA
     2024 : 🌱 Desarrollador Junior
          : Fundamentos Full Stack con Django, React y MySQL
          : Eventos Institucionales y herramentería en el SENA
@@ -74,9 +80,10 @@ timeline
          : Angular + Flask + Cosmos DB sobre Azure
     2026 : 🌳 Producto y plataforma en la Cámara de Comercio
          : Sistema de diseño institucional
-         : Plataforma de Prototipos CCB en producción
+         : Ecosistema Digital de la Cámara en producción
          : 🤖 Pasarela LLM y servidor MCP dentro del producto
-         : Agentes sobre Claude versionados como código
+         : Primera rueda de negocios · 966 matches
+         : Analítica de producto · 643 cuentas
 ```
 
 > 💚 **Mi filosofía:** la IA no reemplaza al desarrollador — potencia al que aprende a dirigirla. Por eso construyo cada producto usando agentes de IA como parte del flujo, sin perder el criterio técnico.
@@ -87,7 +94,7 @@ timeline
 
 <p align="left">
 Soy de Colombia 🇨🇴 — diseñador de producto digital y desarrollador full stack. Trabajo donde se cruzan las dos cosas: entender el problema del negocio y después construir el sistema que lo resuelve.<br><br>
-- 🔭 Hoy construyo plataformas institucionales en producción y productos personales en paralelo.<br>
+- 🔭 Hoy lidero el Ecosistema Digital de la Cámara de Comercio de Barranquilla (643 cuentas, 81.964 empresas en el directorio) y construyo productos personales en paralelo.<br>
 - 🤖 La capa de IA la construyo <b>dentro</b> del producto: pasarela LLM, servidor MCP propio y agentes sobre <b>Claude</b>.<br>
 - 🧱 Me importan la arquitectura, la trazabilidad de los datos y que las cifras publicadas sean consultables.<br>
 - 📚 Siempre aprendiendo: prompt engineering, orquestación de agentes y diseño de producto.<br>
@@ -100,8 +107,9 @@ Soy de Colombia 🇨🇴 — diseñador de producto digital y desarrollador full
 
 | Producto | ¿Qué hace? | Stack | Estado |
 | --- | --- | --- | --- |
-| 🏛️ **Plataforma de Prototipos CCB** | El punto de integración de los productos digitales de la Cámara: un despliegue, un login y una base de datos para todos los prototipos. Monolito modular Django, SPA React, capa de IA transversal y 6 tareas programadas de operación | `Django` `React` `PostgreSQL` `Docker` `Claude API` `MCP` | 🚀 Producción |
-| 🏪 **Tu Mejor Proveedor** | Marketplace B2B sobre el directorio empresarial: proveedores verificados, hoja de vida de empresa en PDF y cotizaciones por correo, con reglas de negocio en PL/pgSQL | `Django` `React` `PostgreSQL` `PL/pgSQL` | 🚀 Producción |
+| 🏛️ **[Ecosistema Digital de la Cámara](https://hub.camarabaq.org.co)** | El punto de integración de los productos digitales de la Cámara: un despliegue, un login y una base de datos para todos. Monolito modular Django, SPA React, capa de IA transversal, analítica propia sin cookies y jobs de operación monitoreados. v1.12, 643 cuentas | `Django` `React` `PostgreSQL` `Docker` `Claude API` `MCP` | 🚀 Producción |
+| 🏪 **Tu Mejor Proveedor** | Marketplace B2B con asistente de IA sobre 81.964 empresas: proveedores verificados, hoja de vida de empresa en PDF y cotizaciones por correo, con reglas de negocio en PL/pgSQL | `Django` `React` `PostgreSQL` `Claude` | 🚀 Producción |
+| 🤝 **Rueda de negocios** | Cruza empresas compradoras y proveedoras en los eventos de la Cámara. Primera edición (Clúster de Energía, dic. 2026): 7 compradoras, 191 inscritas, 966 matches | `Django` `React` `PostgreSQL` | 🚀 Producción |
 | 🎨 **Sistema de Diseño CCB** | Sistema de diseño institucional construido desde el manual de identidad: tokens en CSS y JS, componentes React y motivos de marca en SVG | `React` `Design Tokens` `Tailwind CSS` | 🔒 Interno |
 | 💸 **Gestor de Finanzas Workspace** | Ecosistema de finanzas personales: lee recibos de Gmail, registra histórico en Google Sheets y proyecta pagos en Google Tasks desde un dashboard Angular local-first | `Angular` `TypeScript` `Google APIs` | 🟢 Activo |
 | 🤖 **Agentes IA con Claude** | Laboratorio donde versiono mis agentes de Claude Code como código: definiciones, specs y planes en git, enlazados al directorio operativo | `Claude` `Shell` `Prompt Engineering` | 🟢 Activo |
